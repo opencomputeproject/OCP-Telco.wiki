@@ -65,7 +65,13 @@ This project meets monthly, at alternating times (please check the call calendar
 * [Mailing List](https://ocp-all.groups.io/g/OCP-Open-Edge)
 
 ## Recordings from Past Calls
-
+* [Feb 01, 2024](https://www.youtube.com/watch?v=VzeTOOgtUgk)
+* [Jan 03, 2024](https://www.youtube.com/watch?v=H_9wFxW_WqY)
+* [Dec 07, 2023](https://www.youtube.com/watch?v=ipK-ISMecIQ)
+* [Nov 01, 2023](https://www.youtube.com/watch?v=aGNth8o6wwQ)
+* [Oct 05, 2023](https://www.youtube.com/watch?v=YDbYa9YdUFw)
+* [Sep 12, 2023](https://www.youtube.com/watch?v=IPdODBmx5r8)
+* [Sep 06, 2023](https://www.youtube.com/watch?v=kKGi9WdEHko)
 * [Aug 3, 2023](https://www.youtube.com/watch?v=AVQsLX8f1I4)
 * [July 5, 2023](https://www.youtube.com/watch?v=iViuYuBXmOk)
 * [May 30, 2023](https://www.youtube.com/watch?v=FKLQbxVv6o4)
