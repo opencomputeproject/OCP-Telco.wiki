@@ -64,60 +64,64 @@ This project meets monthly, at alternating times (please check the call calendar
 * [Wiki](https://www.opencompute.org/wiki/Telcos/Edge)
 * [Mailing List](https://ocp-all.groups.io/g/OCP-Open-Edge)
 
-## Recordings from Past Calls
+==Recordings from Past Calls==
 
-* [Jun 06, 2024](https://www.youtube.com/watch?v=kgVsH3z17Js)
-* [May 14, 2024](https://www.youtube.com/watch?v=gfjNBqDzWM8)
-* [Apr 04, 2024](https://www.youtube.com/watch?v=92diVc_Qi1Q)
-* [Mar 12, 2024](https://www.youtube.com/watch?v=ZvKlrxqje3o)
-* [Feb 01, 2024](https://www.youtube.com/watch?v=VzeTOOgtUgk)
-* [Jan 03, 2024](https://www.youtube.com/watch?v=H_9wFxW_WqY)
-* [Dec 07, 2023](https://www.youtube.com/watch?v=ipK-ISMecIQ)
-* [Nov 01, 2023](https://www.youtube.com/watch?v=aGNth8o6wwQ)
-* [Oct 05, 2023](https://www.youtube.com/watch?v=YDbYa9YdUFw)
-* [Sep 12, 2023](https://www.youtube.com/watch?v=IPdODBmx5r8)
-* [Sep 06, 2023](https://www.youtube.com/watch?v=kKGi9WdEHko)
-* [Aug 3, 2023](https://www.youtube.com/watch?v=AVQsLX8f1I4)
-* [July 5, 2023](https://www.youtube.com/watch?v=iViuYuBXmOk)
-* [May 30, 2023](https://www.youtube.com/watch?v=FKLQbxVv6o4)
-* [Feb 2 2023](https://www.youtube.com/watch?v=MDoKiMUhqBs)
-* [Jan 10 2023](https://www.youtube.com/watch?v=gNyNYgRzB-A)
-* April 7th Call Canceled
-* March 2nd Call Not Recorded
-* [February 3rd, 2022](https://www.youtube.com/watch?v=sks3lZS6KRw)
-* [December 2nd, 2021](https://www.youtube.com/watch?v=jxGmd5kazi4)
-* [September 1st, 2021](https://www.youtube.com/watch?v=JS6ygG39KSw)
-* [October 7th, 2021](https://www.youtube.com/watch?v=9zXwTbwnytY)
-* August 5th, 2021 Call Not Recorded
-* [April 1st, 2021](https://www.youtube.com/watch?v=GYZMnqYyqVs)
-* [February 4th, 2021](https://www.youtube.com/watch?v=pELBhVtTmp4)
-* [November 4th, 2020](https://www.youtube.com/watch?v=M_7D0iax_uU)
-* [October 1st, 2020](https://www.youtube.com/watch?v=x01BRPPBRzk)
-* [August 6th, 2020](https://www.youtube.com/watch?v=jsbZAQuNiNo)
-* [July 2nd, 2020](https://www.youtube.com/watch?v=ys4w1NAERKE)
-* [June 4th, 2020](https://www.youtube.com/watch?v=pmruuYJQM9g&feature=youtu.be)
-* [May 6th, 2020](https://www.youtube.com/watch?v=vzOZ5nY1rzw&feature=youtu.be)
-* [April 2nd, 2020](https://www.youtube.com/watch?v=I8PpjE7uvRg&feature=youtu.be)
-* [February 6th, 2020](https://www.youtube.com/watch?v=F1PdzXQn_8I&feature=youtu.be)
-* [December 5th, 2019](https://www.youtube.com/watch?v=xWOdNTNxEGo&feature=youtu.be)
-* [November 6th, 2019](https://www.youtube.com/watch?v=EKZxKWWr8vM&feature=youtu.be)
-* [October 3rd, 2019](https://www.youtube.com/watch?v=cLOnPt6XT8k&feature=youtu.be)
-* [August 1st, 2019](https://www.youtube.com/watch?v=-tCoNj2QzFM&feature=youtu.be)
-* [July 10th, 2019](https://www.youtube.com/watch?v=YvpGRCq6gcI&feature=youtu.be)
-* [June 6th, 2019](https://www.youtube.com/watch?v=UuMx4R9sRGc&feature=youtu.be)
-* [May 14th, 2019](https://www.youtube.com/watch?v=Z3tI2hhtqhI&feature=youtu.be)
-* [April 4th, 2019](https://www.youtube.com/watch?v=rPeaKkmaPHg&feature=youtu.be)
-* [March 6th, 2019](https://www.youtube.com/watch?v=1ZtVVjRhj34&feature=youtu.be)
-* [February 7th, 2019](https://www.youtube.com/watch?v=XC97QwTjg78&feature=youtu.be)
-* [December 6th, 2018](https://www.youtube.com/watch?v=gPu90MuqPDw&feature=youtu.be)
-* [October 4th, 2018](https://www.youtube.com/watch?v=jx1ZXosXCOg&feature=youtu.be)
-* [September 5th, 2018](https://www.youtube.com/watch?v=EP5SdHdnM8Q&feature=youtu.be)
-* [August 2nd, 2018](https://www.youtube.com/watch?v=hf3cY1hmY4k&feature=youtu.be)
-* [July 11th, 2018](https://www.youtube.com/watch?v=pb1VahEEYfg&feature=youtu.be)
-* [May 2nd, 2018](http://files.opencompute.org/oc/public.php?service=files&t=e26febd74956f8ec8e5eb2eb9605df67&download)
-* [March 7th, 2018](http://files.opencompute.org/oc/public.php?service=files&t=add9f3328d705a9fa4f26a217b921e57&download)
-* [February 1st, 2018](http://files.opencompute.org/oc/public.php?service=files&t=28231ba127d3a4a907fd71b862be3714&download)
-* [December 6th, 2017](http://files.opencompute.org/oc/public.php?service=files&t=1c1963c2f5483da70b01064e8fdb9916&download)
+:- [https://www.youtube.com/watch?v=iqJ0g9iefhI Aug 13, 2024]
+:- [https://www.youtube.com/watch?v=It2f7j-Xjqo Aug 01, 2024]
+:- [https://www.youtube.com/watch?v=HsBHJizcPEI Jul 09, 2024]
+:- [https://www.youtube.com/watch?v=VrQ_cW4IdUA Jun 11, 2024]
+:- [https://www.youtube.com/watch?v=kgVsH3z17Js Jun 06, 2024]
+:- [https://www.youtube.com/watch?v=gfjNBqDzWM8 May 14, 2024]
+:- [https://www.youtube.com/watch?v=92diVc_Qi1Q Apr 04, 2024]
+:- [https://www.youtube.com/watch?v=ZvKlrxqje3o Mar 12, 2024]
+:- [https://www.youtube.com/watch?v=VzeTOOgtUgk Feb 01, 2024]
+:- [https://www.youtube.com/watch?v=H_9wFxW_WqY Jan 03, 2024]
+:- [https://www.youtube.com/watch?v=ipK-ISMecIQ Dec 07, 2023]
+:- [https://www.youtube.com/watch?v=aGNth8o6wwQ Nov 01, 2023]
+:- [https://www.youtube.com/watch?v=YDbYa9YdUFw Oct 05, 2023]
+:- [https://www.youtube.com/watch?v=IPdODBmx5r8 Sep 12, 2023]
+:- [https://www.youtube.com/watch?v=kKGi9WdEHko Sep 06, 2023]
+:- [https://www.youtube.com/watch?v=AVQsLX8f1I4 Aug 3, 2023]
+:- [https://www.youtube.com/watch?v=iViuYuBXmOk July 5, 2023]
+:- [https://www.youtube.com/watch?v=FKLQbxVv6o4 May 30, 2023]
+:- [https://www.youtube.com/watch?v=MDoKiMUhqBs Feb 2 2023]
+:- [https://www.youtube.com/watch?v=gNyNYgRzB-A Jan 10 2023]
+:- April 7th Call Canceled
+:- March 2nd Call Not Recorded
+:- [https://www.youtube.com/watch?v=sks3lZS6KRw February 3rd, 2022]
+:- [https://www.youtube.com/watch?v=jxGmd5kazi4 December 2nd, 2021]
+:- [https://www.youtube.com/watch?v=JS6ygG39KSw September 1st, 2021]
+:- [https://www.youtube.com/watch?v=9zXwTbwnytY October 7th, 2021]
+:- August 5th, 2021 Call Not Recorded
+:- [https://www.youtube.com/watch?v=GYZMnqYyqVs April 1st, 2021]
+:- [https://www.youtube.com/watch?v=pELBhVtTmp4 February 4th, 2021]
+:- [https://www.youtube.com/watch?v=M_7D0iax_uU November 4th, 2020]
+:- [https://www.youtube.com/watch?v=x01BRPPBRzk October 1st, 2020]
+:- [https://www.youtube.com/watch?v=jsbZAQuNiNo August 6th, 2020]
+:- [https://www.youtube.com/watch?v=ys4w1NAERKE July 2nd, 2020]
+:- [https://www.youtube.com/watch?v=pmruuYJQM9g&feature=youtu.be June 4th, 2020]
+:- [https://www.youtube.com/watch?v=vzOZ5nY1rzw&feature=youtu.be May 6th, 2020]
+:- [https://www.youtube.com/watch?v=I8PpjE7uvRg&feature=youtu.be April 2nd, 2020]
+:- [https://www.youtube.com/watch?v=F1PdzXQn_8I&feature=youtu.be February 6th, 2020]
+:- [https://www.youtube.com/watch?v=xWOdNTNxEGo&feature=youtu.be December 5th, 2019]
+:- [https://www.youtube.com/watch?v=EKZxKWWr8vM&feature=youtu.be November 6th, 2019]
+:- [https://www.youtube.com/watch?v=cLOnPt6XT8k&feature=youtu.be October 3rd, 2019]
+:- [https://www.youtube.com/watch?v=-tCoNj2QzFM&feature=youtu.be August 1st, 2019]
+:- [https://www.youtube.com/watch?v=YvpGRCq6gcI&feature=youtu.be July 10th, 2019]
+:- [https://www.youtube.com/watch?v=UuMx4R9sRGc&feature=youtu.be June 6th, 2019]
+:- [https://www.youtube.com/watch?v=Z3tI2hhtqhI&feature=youtu.be May 14th, 2019]
+:- [https://www.youtube.com/watch?v=rPeaKkmaPHg&feature=youtu.be April 4th, 2019]
+:- [https://www.youtube.com/watch?v=1ZtVVjRhj34&feature=youtu.be March 6th, 2019]
+:- [https://www.youtube.com/watch?v=XC97QwTjg78&feature=youtu.be February 7th, 2019]
+:- [https://www.youtube.com/watch?v=gPu90MuqPDw&feature=youtu.be December 6th, 2018]
+:- [https://www.youtube.com/watch?v=jx1ZXosXCOg&feature=youtu.be October 4th, 2018]
+:- [https://www.youtube.com/watch?v=EP5SdHdnM8Q&feature=youtu.be September 5th, 2018]
+:- [https://www.youtube.com/watch?v=hf3cY1hmY4k&feature=youtu.be August 2nd, 2018]
+:- [https://www.youtube.com/watch?v=pb1VahEEYfg&feature=youtu.be July 11th, 2018]
+:- [http://files.opencompute.org/oc/public.php?service=files&t=e26febd74956f8ec8e5eb2eb9605df67&download May 2nd, 2018]
+:- [http://files.opencompute.org/oc/public.php?service=files&t=add9f3328d705a9fa4f26a217b921e57&download March 7th, 2018]
+:- [http://files.opencompute.org/oc/public.php?service=files&t=28231ba127d3a4a907fd71b862be3714&download February 1st, 2018]
+:- [http://files.opencompute.org/oc/public.php?service=files&t=1c1963c2f5483da70b01064e8fdb9916&download December 6th, 2017]
 
 ## Telco Project Technical Workshops
 
