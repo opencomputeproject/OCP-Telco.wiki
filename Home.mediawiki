@@ -68,6 +68,7 @@ This project meets monthly, at alternating times (please check the call calendar
 
 ==Recordings from Past Calls==
 
+:- [https://www.youtube.com/watch?v=TjbJXXOjUIQ Sep 04, 2024]
 :- [https://www.youtube.com/watch?v=iqJ0g9iefhI Aug 13, 2024]
 :- [https://www.youtube.com/watch?v=It2f7j-Xjqo Aug 01, 2024]
 :- [https://www.youtube.com/watch?v=HsBHJizcPEI Jul 09, 2024]
@@ -124,7 +125,6 @@ This project meets monthly, at alternating times (please check the call calendar
 :- [http://files.opencompute.org/oc/public.php?service=files&t=add9f3328d705a9fa4f26a217b921e57&download March 7th, 2018]
 :- [http://files.opencompute.org/oc/public.php?service=files&t=28231ba127d3a4a907fd71b862be3714&download February 1st, 2018]
 :- [http://files.opencompute.org/oc/public.php?service=files&t=1c1963c2f5483da70b01064e8fdb9916&download December 6th, 2017]
-
 
 ==Telco Project Technical Workshops==
 
